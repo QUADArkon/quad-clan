@@ -2,6 +2,88 @@
    Add entries here progressively as files are published. */
 window.QUAD_FILES = [
 {
+  "category": "bots",
+  "title": "Frogbot 0.12c",
+  "latestTitle": "Frogbot 0.12c",
+  "date": "19981023",
+  "version": "0.12c",
+  "author": "Robert Field",
+  "rating": 3,
+  "description": "Frogbot is an AI bot modification for Quake designed to provide challenging, human-like opponents for deathmatch play. It features waypoint-based navigation, configurable skill levels, weapon selection, advanced movement and jumping, teamplay support, and several gameplay options. Version 0.12 improves jump prediction and movement, adds support for ztndm3, and includes various bug fixes.",
+  "active": true,
+  "filename": "frogbot012c.zip",
+  "size": "375 KB",
+  "id": "forgbot012c"
+},
+{
+  "category": "mods",
+  "title": "RuneQuake 1.4.21",
+  "latestTitle": "RuneQuake 1.4.21",
+  "date": "20151005",
+  "version": "1.4.21",
+  "author": "SlotZero",
+  "rating": 4,
+  "description": "Quake 1 multiplayer server mod built around rune-based gameplay. RuneQuake adds collectible runes that grant players a variety of special abilities, expanding the classic deathmatch experience. The mod also features alternate weapons, multiple gameplay modes, observer and camera features, voting, extensive server configuration options, and administrator controls. Source code is included in the package.",
+  "active": true,
+  "filename": "runequake-1.4.21.zip",
+  "size": "1.47 MB",
+  "id": "runequake1421"
+},
+{
+  "category": "engines",
+  "title": "QuakeSpasm",
+  "latestTitle": "QuakeSpasm",
+  "date": "20261029",
+  "version": "0.97",
+  "author": "Ö. Sezer",
+  "rating": 4,
+  "description": "QuakeSpasm is a modern cross-platform Quake engine based on FitzQuake, providing 64-bit support, raised engine limits, improved graphics, external music playback and extensive bug fixes while maintaining compatibility with classic Quake maps and mods.",
+  "active": true,
+  "downloads": [
+    {
+      "label": "Windows x86",
+      "filename": "quakespasm-0.97.0_windows.zip",
+      "size": "2265 KB"
+    },
+    {
+      "label": "Windows x64",
+      "filename": "quakespasm-0.97.0_win64.zip",
+      "size": "2404 KB"
+    },
+    {
+      "label": "Linux x86",
+      "filename": "quakespasm-0.97.0_linux-x86.tar.gz",
+      "size": "696 KB"
+    },
+    {
+      "label": "Linux x64",
+      "filename": "quakespasm-0.97.0_linux-x64.tar.gz",
+      "size": "820 KB"
+    },
+    {
+      "label": "Mac OSX (SDL-1.2)",
+      "filename": "QuakeSpasm-0.97.0-osx-SDL1.zip",
+      "size": "4676 KB"
+    },
+    {
+      "label": "Mac OSX (SDL-2.0)",
+      "filename": "QuakeSpasm-0.97.0-osx-SDL2.zip",
+      "size": "5863 KB"
+    },
+    {
+      "label": "Source code (exe)",
+      "filename": "quakespasm-0.97.0.tar.gz",
+      "size": "11277 KB"
+    },
+    {
+      "label": "Source code (lib)",
+      "filename": "quakespasm-0.97.0-libsrc.tar.gz",
+      "size": "24582 KB"
+    }
+  ],
+  "id": "quakespasm"
+},
+{
   "category": "engines",
   "title": "Proquake",
   "latestTitle": "Proquake",
