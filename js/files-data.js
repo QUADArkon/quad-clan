@@ -3,6 +3,20 @@
 window.QUAD_FILES = [
 {
   "category": "maps_mp",
+  "title": "The Shadow of Sin",
+  "latestTitle": "The Shadow of Sin",
+  "date": "19970125",
+  "version": "1",
+  "author": "Vittorio Benintende",
+  "rating": 3,
+  "description": "The Shadow of Sin is a large, metal-themed Deathmatch map by Italian author Vittorio Benintende, featuring interconnected chambers, long corridors, elevated walkways, and hazardous areas filled with water, lava, and slime. Its elaborate traps include spike shooters, crushing mechanisms, and a complex obstacle course of eight moving platforms leading to Red Armor, the Pentagram of Protection, and the Quad Damage area. Teleporters connect different sections of the level, while a generous selection of weapons and power-ups supports intense multiplayer combat.",
+  "active": true,
+  "filename": "tsos.zip",
+  "size": "631 KB",
+  "id": "theshadowofsin"
+},
+{
+  "category": "maps_mp",
   "title": "Japanese Frags",
   "latestTitle": "Japanese Frags",
   "date": "20121217",
