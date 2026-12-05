@@ -3,6 +3,20 @@
 window.QUAD_FILES = [
 {
   "category": "maps_mp",
+  "title": "The Outpost",
+  "latestTitle": "The Outpost",
+  "date": "19970814",
+  "version": "1",
+  "author": "NpN",
+  "rating": 2,
+  "description": "The Outpost is a compact Deathmatch map by Italian author NpN, designed for 2–5 players. Built around a large two-level arena, it features elevated walkways, interconnected platforms, and a smaller adjoining section supported by columns. Its medieval and metal-themed architecture incorporates textures from Quake's mission packs, while four teleporters and two moving platforms provide alternative routes between different elevations. A varied selection of weapons, including two Rocket Launchers, along with three types of armor and a Quad Damage power-up, encourages fast-paced combat and control of strategic positions.",
+  "active": true,
+  "filename": "w1.zip",
+  "size": "136 KB",
+  "id": "theoutpost"
+},
+{
+  "category": "maps_mp",
   "title": "The Shadow of Sin",
   "latestTitle": "The Shadow of Sin",
   "date": "19970125",
