@@ -2,6 +2,34 @@
    Add entries here progressively as files are published. */
 window.QUAD_FILES = [
 {
+  "category": "maps_sp",
+  "title": "Tempio",
+  "latestTitle": "Tempio",
+  "date": "19980104",
+  "version": "1",
+  "author": "Lka",
+  "rating": 2,
+  "description": "Created by Lka, Tempio is a small Quake single-player adventure centered around a temple. The release includes two maps: the journey begins outside the temple, where players can choose between three difficulty settings, before continuing into the temple for the main adventure.",
+  "active": true,
+  "filename": "tempio.zip",
+  "size": "426 KB",
+  "id": "tempio"
+},
+{
+  "category": "maps_sp",
+  "title": "Somewhere In Time...",
+  "latestTitle": "Somewhere In Time...",
+  "date": "19970601",
+  "version": "1",
+  "author": "Nello",
+  "rating": 3,
+  "description": "A large single-player Quake map by Nello (PSYCHO), also supporting cooperative and deathmatch play for up to four players. Set in a mysterious ancient location inhabited by strange creatures, the level was designed to offer an accessible and entertaining experience rather than an excessively difficult challenge. It features no difficulty settings and was developed in just six days.",
+  "active": true,
+  "filename": "swintime.zip",
+  "size": "693 KB",
+  "id": "somewhereintime"
+},
+{
   "category": "maps_mp",
   "title": "The Outpost",
   "latestTitle": "The Outpost",
