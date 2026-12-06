@@ -2,6 +2,20 @@
    Add entries here progressively as files are published. */
 window.QUAD_FILES = [
 {
+  "category": "maps_mp",
+  "title": "QW Italy 2022",
+  "latestTitle": "QW Italy 2022",
+  "date": "20221109",
+  "version": "1",
+  "author": "QuakeR",
+  "rating": 3,
+  "description": "A large QuakeWorld Team Deathmatch map created by QuakeR, with item placement by Link. Set in an Italian-style urban environment, it features a sprawling network of buildings, rooftops, courtyards and interconnected passages, with varied elevations and a mixture of indoor and outdoor spaces. Weapons, armor and power-ups are distributed throughout the level, while a teleport connects two distant areas.",
+  "active": true,
+  "filename": "italy.zip",
+  "size": "2.12 MB",
+  "id": "qwitaly2022"
+},
+{
   "category": "maps_sp",
   "title": "Tempio",
   "latestTitle": "Tempio",
