@@ -2,6 +2,62 @@
    Add entries here progressively as files are published. */
 window.QUAD_FILES = [
 {
+  "category": "mods",
+  "title": "Human Decision Required",
+  "latestTitle": "Human Decision Required",
+  "date": "19970506",
+  "version": "Beta",
+  "author": "Maurizio Majelli",
+  "rating": 2,
+  "description": "Human Decision Required (HDR) is an unfinished Quake Total Conversion project by Italian developer Maurizio Majelli, inspired by the 1970s science-fiction television series Space: 1999. Intended to recreate Moonbase Alpha with original models, textures, sounds and artwork, the project follows the pilot of Eagle 8 as he attempts to rescue his imprisoned companions from an alien invasion. Its planned five-level campaign featured locations from the series, including the Main Mission, Eagle hangars, launch pads and connecting corridors, alongside redesigned weapons, equipment and enemies inspired by individual episodes. The gameplay was intended to emphasize suspense and survival over Quake's fast-paced combat, with tougher enemies and reduced blood effects.",
+  "active": true,
+  "filename": "hdr-prel.zip",
+  "size": "3.68 MB",
+  "id": "humandecisionrequired"
+},
+{
+  "category": "maps_mp",
+  "title": "Penumbra Moris",
+  "latestTitle": "Penumbra Moris",
+  "date": "20140209",
+  "version": "1",
+  "author": "Xeno",
+  "rating": 3,
+  "description": "Penumbra Moris is an original Quake deathmatch map by Alessandro \"Xeno\" Mazza, set in a sprawling metal-themed complex. Its predominantly horizontal architecture features large interconnected chambers, corridors, stairways and raised sections, with several distinct combat areas. Six deathmatch starts are distributed throughout the map, while nine teleport connections link distant sections of the complex, including multiple entrances leading to a shared elevated destination. The weapon selection includes two Rocket Launchers, a Lightning Gun and a Grenade Launcher, alongside all three armor tiers, Quad Damage, the Pentagram of Protection and the Ring of Shadows.",
+  "active": true,
+  "filename": "penumbra.zip",
+  "size": "207 KB",
+  "id": "penumbramoris"
+},
+{
+  "category": "maps_mp",
+  "title": "Aedes Conflictum",
+  "latestTitle": "Aedes Conflictum",
+  "date": "20120914",
+  "version": "1",
+  "author": "Xeno",
+  "rating": 3,
+  "description": "Aedes Conflictum is an extensive Deathmatch reworking of Quake's original E1M7, The House of Chthon, by Alessandro \"Xeno\" Mazza. Removing the original boss encounter and single-player progression, the remake substantially expands and redesigns the level into a large, predominantly metal-themed multiplayer arena. Its architecture features two imposing sections connected through a central structure, with interconnected platforms, passages and substantial changes in elevation. Nine deathmatch starts are distributed throughout the map, while four teleports provide alternative routes between different areas, including a deep lower section. The weapon selection includes two Rocket Launchers and two Grenade Launchers, alongside Green and Red Armor and Quad Damage. A moving platform and two message-triggered areas displaying \"Best Way To Hell\" and \"Curiosity Is Paid\" add further interactive details.",
+  "active": true,
+  "filename": "xdme1m7.zip",
+  "size": "312 KB",
+  "id": "aedesconflictum"
+},
+{
+  "category": "maps_mp",
+  "title": "Welcome to Area 6",
+  "latestTitle": "Welcome to Area 6",
+  "date": "20120914",
+  "version": "1",
+  "author": "Xeno",
+  "rating": 4,
+  "description": "Welcome to Area 6 is an original Quake deathmatch map by Alessandro \"Xeno\" Mazza, set in a large industrial and technological complex. Its multi-level architecture combines broad curved sections, interconnected rooms, stairways, elevated walkways and platforms, with substantial changes in elevation throughout the level. Six deathmatch starts are distributed across different areas, while five teleport entrances connect three destinations. The weapon selection includes two Rocket Launchers, a Lightning Gun and a Grenade Launcher, alongside Green and Red Armor and numerous health pickups. Interactive elements include a door and two push triggers.",
+  "active": true,
+  "filename": "bloodshed.zip",
+  "size": "718 KB",
+  "id": "welcometoarea6"
+},
+{
   "category": "maps_mp",
   "title": "QW Italy 2022",
   "latestTitle": "QW Italy 2022",

@@ -1,5 +1,17 @@
 const newsArchive = [
 {
+  "id": "20261213-an-early-christmas-gift",
+  "date": "20261213",
+  "author": "Arkon",
+  "title": "An early Christmas gift",
+  "content": [
+    {
+      "type": "paragraph",
+      "html": "<p>Christmas came a little early this year!</p>\n\n<p>Xeno recently sent me around <strong>5 GB of files from XA</strong>, a project we started together about ten years ago and, for one reason or another, never managed to finish.</p>\n\n<p>Going through all that old material will certainly bring back some memories, but the package also contained an unexpected surprise: <strong>three previously unreleased Quake maps</strong>.</p>\n\n<p><em>Welcome to Area 6</em>, <em>Aedes Conflictum</em> and <em>Penumbra Moris</em> have now been recovered, documented and added to the Files section.</p>\n\n<p><strong>Thanks, Xeno!</strong></p>"
+    }
+  ]
+},
+{
   "id": "20261205-the-hunt-for-italian-quake-files",
   "date": "20261205",
   "author": "Arkon",
